@@ -1,0 +1,11 @@
+{
+    "chat.mcp.serverSampling": {
+        "kafka-mcp/.vscode/mcp.json: kafka-mcp-server": {
+            "allowedModels": [
+                "github.copilot-chat/gpt-4.1",
+                "github.copilot-chat/claude-3.5-sonnet",
+                "github.copilot-chat/gpt-4o"
+            ]
+        }
+    }
+}

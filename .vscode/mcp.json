@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "kafka-mcp-server": {
+            "type": "stdio",
+            "command": "D:\\3_Kafka\\Kafka_event\\kafka-mcp\\venv\\Scripts\\python.exe",
+            "args": [
+                "D:\\3_Kafka\\Kafka_event\\kafka-mcp\\server_skeleton.py"
+            ]
+        }
+    }
+}
